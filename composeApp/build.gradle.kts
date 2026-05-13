@@ -24,9 +24,6 @@ kotlin {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
-            implementation(libs.spring.boot.starter.data.jpa)
-            implementation(libs.jackson.module.kotlin)
-            runtimeOnly(libs.postgresql)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
@@ -34,6 +31,9 @@ kotlin {
         jvmMain.dependencies {
             implementation(compose.desktop.currentOs)
             implementation(libs.kotlinx.coroutinesSwing)
+            implementation(libs.spring.boot.starter.data.jpa)
+            implementation(libs.jackson.module.kotlin)
+            runtimeOnly(libs.postgresql)
         }
     }
 }

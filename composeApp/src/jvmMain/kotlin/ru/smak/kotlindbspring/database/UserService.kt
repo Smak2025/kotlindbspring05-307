@@ -14,4 +14,6 @@ class UserService(
     fun registerUser(login: String, email: String): User {
         return userRepository.save(User(login, email))
     }
+
+    fun findAllUsers(): List<User> = userRepository.findAll()
 }

@@ -8,7 +8,7 @@ import jakarta.persistence.Table
 
 @Entity
 @Table(name = "users")
-data class User(
+open class User(
     var login: String,
     var email: String,
 ) {
